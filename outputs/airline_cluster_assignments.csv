@@ -1,15 +1,15 @@
-IATA_CODE,AIRLINE,cluster
-AA,American Airlines Inc.,0
-AS,Alaska Airlines Inc.,3
-B6,JetBlue Airways,0
-DL,Delta Air Lines Inc.,0
-EV,Atlantic Southeast Airlines,0
-F9,Frontier Airlines Inc.,2
-HA,Hawaiian Airlines Inc.,1
-MQ,American Eagle Airlines Inc.,0
-NK,Spirit Air Lines,2
-OO,Skywest Airlines Inc.,0
-UA,United Air Lines Inc.,0
-US,US Airways Inc.,3
-VX,Virgin America,3
-WN,Southwest Airlines Co.,0
+AIRLINE,cluster
+AA,1
+AS,2
+B6,0
+DL,1
+EV,3
+F9,0
+HA,2
+MQ,3
+NK,0
+OO,3
+UA,1
+US,0
+VX,0
+WN,1
