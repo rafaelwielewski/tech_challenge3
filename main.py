@@ -99,7 +99,7 @@ def run_airport_clustering(flights_df, airports_df, feature_eng):
     return analyzer
 
 
-def run_route_clustering(flights_df, feature_eng):
+def run_route_clustering(flights_df, airports_df, feature_eng):
     """Executar clustering de rotas."""
     print("\n" + "█"*80)
     print("█" + " "*78 + "█")
@@ -116,6 +116,11 @@ def run_route_clustering(flights_df, feature_eng):
 
     # Salvar
     analyzer.save_results()
+
+    # Criar mapa de rotas
+    if analyzer.route_features is not None:
+        map_gen = MapGenerator()
+        map_gen.create_route_map(analyzer.route_features, airports_df)
 
     return analyzer
 
@@ -231,7 +236,7 @@ def main():
         results['airports'] = run_airport_clustering(flights_df, airports_df, feature_eng)
 
     if run_all or args.routes:
-        results['routes'] = run_route_clustering(flights_df, feature_eng)
+        results['routes'] = run_route_clustering(flights_df, airports_df, feature_eng)
 
     if run_all or args.anomalies:
         results['anomalies'] = run_anomaly_detection(flights_df)

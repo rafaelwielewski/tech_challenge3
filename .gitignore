@@ -12,8 +12,6 @@ __pycache__/
 
 # Jupyter Notebook
 .ipynb_checkpoints/
-*.ipynb
-
 # IDE
 .vscode/
 .idea/
@@ -31,3 +29,6 @@ Thumbs.db
 airlines.csv
 airports.csv
 flights.csv
+
+# Presentation files
+apresentacao/
